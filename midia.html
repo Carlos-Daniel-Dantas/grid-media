@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <style>
+        body{
+            background-color: lightskyblue;
+            height: 100vh;
+        }
+
+        .container-01{
+            width: 150px;
+            height: 50vh;
+            background-color: lightgreen;
+        }
+
+        @media (min-width: 400px) {
+            body{
+                display: flex;
+                justify-content: center;
+                background-color: rgb(255, 0, 0);
+            }
+
+            .container-01{
+                
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                
+                width: 200px;
+                height: 20vh;
+                background-color: orange;
+                border-radius: 2px solid red;
+            }
+        }
+
+
+        @media (min-width: 996px) {
+            body{
+                background-color: rgb(0, 255, 42);
+            }
+        }
+
+    </style>
+<body>
+    <div class="container-01"></div>
+</body>
+</html>
